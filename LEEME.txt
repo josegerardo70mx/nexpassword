@@ -1,0 +1,13 @@
+NEXPASSWORD - primera version (Vue 3 + TypeScript)
+
+1. Guarda el archivo ZIP en ~/Descargas.
+2. En una SEGUNDA terminal, sin cerrar la de Vite:
+   cd ~/Documentos/projects/nexpassword
+   cp src/App.vue src/App.vue.bak
+   cp src/assets/main.css src/assets/main.css.bak
+   unzip -o ~/Descargas/nexpassword-inicial.zip
+3. Visita http://localhost:5173 y actualiza.
+
+La generacion ocurre solo en tu navegador con crypto.getRandomValues.
+No usa backend ni guarda contrasenas en el servidor.
+El indicador de fortaleza es una aproximacion, no una auditoria.

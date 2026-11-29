@@ -1,0 +1,126 @@
+:root {
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f3f7ff;
+  background: #081225;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+html { min-width: 320px; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .46; }
+button:focus-visible, input:focus-visible { outline: 3px solid #70d2ff; outline-offset: 3px; }
+.site-shell { min-height: 100vh; background: radial-gradient(ellipse 90% 60% at 83% 13%, #193356 0%, transparent 68%), #081225; }
+.container { max-width: 990px; padding: 0 26px; margin: 0 auto; }
+.topbar { height: 94px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 12px; color: #fff; font-size: 1.25rem; font-weight: 800; letter-spacing: -.035em; }
+.brand-icon { background: linear-gradient(140deg, #33bfff, #2379ed); border-radius: 13px; width: 41px; height: 41px; display: grid; place-items: center; font-size: 33px; line-height: 1; color: white; }
+.brand-accent { color: #55cafa; }
+.header-right { display: flex; align-items: center; gap: 20px; }
+.desktop-tag { color: #829abf; font-size: .67rem; font-weight: 800; letter-spacing: .17em; }
+.language-switch { display: flex; padding: 4px; gap: 3px; border: 1px solid #2c3d5b; background: #0d1d35; border-radius: 11px; }
+.language-switch button { color: #a6b7d0; border: none; background: transparent; border-radius: 7px; padding: 7px 11px; font-size: .75rem; font-weight: 800; }
+.language-switch button.selected { background: #def5ff; color: #0e2b44; }
+.hero { padding: 57px 0 42px; text-align: center; }
+.eyebrow { color: #78d8ff; font-weight: 800; letter-spacing: .23em; font-size: .7rem; display: inline-flex; gap: 11px; align-items: center; }
+.dot { width: 8px; height: 8px; background: #46deb1; border-radius: 50%; box-shadow: 0 0 16px #43bca5; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); letter-spacing: -.06em; line-height: 1.07; margin: 18px auto; max-width: 850px; }
+.hero h1 span { display: block; color: #57c5ff; }
+.hero p { color: #a4b4ce; max-width: 575px; margin: 0 auto; line-height: 1.65; font-size: 1.05rem; }
+.hero-badges { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 23px; }
+.hero-badges span { border: 1px solid #263e58; background: #12243b; border-radius: 999px; color: #bfdbeb; padding: 8px 13px; font-size: .77rem; }
+.studio { background: #101e34; border: 1px solid #2d405d; border-radius: 23px; padding: 34px; box-shadow: 0 25px 80px #0005; max-width: 780px; margin: 0 auto; }
+.studio-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: 27px; }
+.section-kicker { color: #66c5fa; font-size: .68rem; letter-spacing: .19em; font-weight: 800; }
+.studio-heading h2 { font-size: clamp(1.3rem, 3vw, 1.8rem); margin: 9px 0 0; letter-spacing: -.02em; }
+.mini-lock { display: grid; place-items: center; background: #183450; border: 1px solid #315674; width: 44px; height: 44px; border-radius: 13px; }
+.output-box { border: 1px solid #3c5a7f; background: #09182b; border-radius: 15px; padding: 18px; }
+.small-label { display: block; color: #9db7d5; font-size: .76rem; font-weight: 700; margin-bottom: 11px; }
+.output-row { display: flex; gap: 9px; align-items: center; }
+.password-output { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: #fff; font-size: clamp(.98rem, 2.6vw, 1.35rem); letter-spacing: .035em; font-weight: 650; }
+.password-output:focus-visible { outline: 1px solid #66cbf9; outline-offset: 5px; }
+.icon-button { width: 39px; height: 39px; flex: 0 0 39px; background: #1d3552; border-radius: 10px; color: #cbecff; border: 1px solid #375a7f; font-size: 1.3rem; }
+.copy-button { border: 0; background: #42bdff; color: #05203a; border-radius: 10px; padding: 11px 13px; font-size: .82rem; font-weight: 800; white-space: nowrap; }
+.copy-button:hover, .generate-button:hover { filter: brightness(1.12); }
+.strength-heading { display: flex; justify-content: space-between; align-items: center; margin: 19px 0 11px; font-size: .82rem; color: #b4c5db; }
+.strength-heading strong { font-size: .81rem; }
+.strength-0 { color: #a5b4c5; } .strength-1 { color: #ff7979; } .strength-2 { color: #ffbd63; } .strength-3 { color: #91dbff; } .strength-4 { color: #5fe4b2; }
+.strength-bars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; }
+.strength-bars span { height: 7px; border-radius: 999px; background: #2b3d55; }
+.strength-bars .active-1 { background: #ff7979; } .strength-bars .active-2 { background: #ffbd63; } .strength-bars .active-3 { background: #4bbaf3; } .strength-bars .active-4 { background: #56dfaf; }
+.settings-divider { height: 1px; background: #293c57; margin: 30px 0; }
+.length-heading { display: flex; align-items: center; justify-content: space-between; font-weight: 750; }
+.length-value { background: #1c3653; border: 1px solid #315875; color: #7bdbff; border-radius: 10px; padding: 8px 12px; font-size: 1.1rem; }
+.length-value small { color: #b3c9dc; font-size: .65rem; font-weight: 500; }
+.length-slider { width: 100%; accent-color: #42bdff; margin: 23px 0 2px; cursor: pointer; }
+.range-ends { display: flex; justify-content: space-between; color: #8299b5; font-size: .74rem; }
+.options-heading { margin: 29px 0 17px; }
+.options-heading h3 { margin: 0 0 6px; font-size: 1rem; }
+.options-heading p { margin: 0; color: #93a6c0; font-size: .81rem; }
+.options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
+.option { background: #172944; border: 1px solid #334a67; border-radius: 12px; padding: 15px; display: flex; gap: 10px; align-items: center; cursor: pointer; }
+.option:hover { border-color: #4f9bd1; }
+.option input { accent-color: #41bfff; width: 17px; height: 17px; cursor: pointer; }
+.option span { flex: 1; font-size: .85rem; font-weight: 650; }
+.option code { color: #7ccbf6; font-size: .75rem; }
+.generate-button { display: block; width: 100%; margin-top: 25px; border: 0; border-radius: 12px; padding: 15px; background: linear-gradient(110deg, #50cbff, #348df4); color: #081e37; font-weight: 850; font-size: .98rem; }
+.generate-button span { font-size: 1.25rem; vertical-align: -.04em; margin-right: 6px; }
+.action-message { min-height: 17px; text-align: center; color: #8ddabf; font-size: .74rem; margin: 11px 0 0; }
+.privacy-note { display: flex; gap: 17px; max-width: 780px; margin: 21px auto 0; padding: 21px; border: 1px solid #213c4e; border-radius: 16px; background: #0c2230; }
+.privacy-icon { color: #56dcb4; font-size: 1.7rem; line-height: 1; }
+.privacy-note h3 { font-size: .91rem; margin: 0 0 6px; }
+.privacy-note p { color: #9fb8c7; line-height: 1.55; font-size: .81rem; margin: 0; }
+.footer { color: #607c9b; text-align: center; padding: 34px 24px 25px; font-size: .75rem; }
+@media (max-width: 700px) {
+  .topbar { height: 78px; }
+  .desktop-tag { display: none; }
+  .hero { padding: 38px 0 32px; }
+  .hero h1 { font-size: clamp(2.15rem, 9vw, 3.1rem); }
+  .hero p { font-size: .94rem; }
+  .studio { padding: 22px; border-radius: 18px; }
+}
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+  .brand { font-size: 1.09rem; }
+  .brand-icon { width: 35px; height: 35px; font-size: 27px; }
+  .hero-badges { gap: 8px; }
+  .hero-badges span { font-size: .7rem; }
+  .studio { padding: 17px; }
+  .studio-heading { margin-bottom: 19px; }
+  .studio-heading h2 { font-size: 1.25rem; }
+  .mini-lock { width: 37px; height: 37px; }
+  .output-box { padding: 12px; }
+  .copy-button span { display: none; }
+  .copy-button { font-size: 1.3rem; padding: 7px 13px; }
+  .options-grid { grid-template-columns: 1fr; gap: 8px; }
+  .option { padding: 11px; }
+}
+
+/* NexPassword - Hover del botón Generar */
+.generate-button {
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease,
+              filter 0.2s ease;
+}
+
+@media (hover: hover) {
+  .generate-button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(66, 189, 255, 0.35);
+    filter: brightness(1.15);
+  }
+}
+
+.generate-button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 3px 10px rgba(66, 189, 255, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .generate-button {
+    transition: none;
+  }
+}
